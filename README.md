@@ -44,7 +44,7 @@ Contains:
 
 - Overall default rate is **22.1%**
 - Male customers have higher default risk than female customers
-- Customers aged **50+** show the highest default rate
+- Customers aged **50+** exhibited elevated default rates relative to younger segments
 - Lower credit limits are associated with higher default probability
 - Repayment delays of **2+ months** strongly predict future default
 
