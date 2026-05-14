@@ -1,8 +1,6 @@
 # Credit Risk Analysis Project
 [View the Full Analysis Notebook Here](./credit_risk_analysis.ipynb)
 
-# Credit Risk Analysis Project
-
 ## Project Overview
 This project analyzes customer credit card behavior to identify patterns associated with loan default risk.
 
