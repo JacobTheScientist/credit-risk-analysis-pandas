@@ -76,10 +76,10 @@ Contains:
 ```bash
 credit-risk-analysis-pandas/
 │
-├── README.md
-├── credit-risk-analysis.ipynb
-├── images/
-└── data/
+├── images/                     # Charts and Visualization
+├── README.md                   # Project documentation
+├── credit-risk-analysis.ipynb  # Main analysis notebook
+
 ```
 
 ---
