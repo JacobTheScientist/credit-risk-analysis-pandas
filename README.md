@@ -1,5 +1,4 @@
 # Credit Risk Analysis Project
-[View the Full Analysis Notebook Here](./credit_risk_analysis.ipynb)
 
 ## Project Overview
 This project analyzes customer credit card behavior to identify patterns associated with loan default risk.
@@ -58,6 +57,19 @@ Contains:
 - Prioritize repayment history in credit risk scoring models
 
 ---
+## Sample Visualizations
+
+### Default Rate Distribution
+![Default Rate](images/age_default_chart.png)
+
+### Repayment Behavior Analysis
+![Repayment Behavior](images/repayment_behavior.png)
+
+### Credit Limit Chart
+![Credit_Limit](images/credit_limit_chart.png)
+
+### Gender Default Chart
+![(Gender Default)](images/gender_default_chart.png)
 
 ## Project Structure
 
